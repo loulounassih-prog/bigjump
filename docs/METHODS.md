@@ -12,7 +12,7 @@ the share of the loss carried by the worst variable.
 - For light tails (Gaussian), the conditioned variables share the deficit: each moves by about $S/N$, and $C$ stays small. This is the **democratic** regime.
 - For heavy tails (regularly varying, as for a Student-$t$) and large $s$, one variable absorbs the deficit and the others behave as if nothing happened: $C \to 1$. This is the **one big jump** regime, also called condensation (Armendáriz and Loulakis, 2011).
 
-The same dichotomy governs the maximum degree of a random triangulation (companion project `randtri`), where the degrees are i.i.d. variables conditioned on their sum. Here the variables are stock returns and the sum is a portfolio.
+The same dichotomy governs the maximum degree of a random triangulation (companion project [`randtri`](https://github.com/loulounassih-prog/randtri)), where the degrees are i.i.d. variables conditioned on their sum. Here the variables are stock returns and the sum is a portfolio.
 
 ## Exact Monte Carlo for conditioned sums (`conditional.py`)
 
