@@ -2,6 +2,9 @@
 
 [![tests](https://github.com/loulounassih-prog/bigjump/actions/workflows/tests.yml/badge.svg)](https://github.com/loulounassih-prog/bigjump/actions/workflows/tests.yml)
 
+> [!NOTE]
+> This project now lives in [`randtri/applications/bigjump`](https://github.com/loulounassih-prog/randtri/tree/main/applications/bigjump), next to the other applications of the same mathematics. The code here is version 0.5.0, the same as there; new versions will appear there only.
+
 **One big jump or a democratic move?** When a portfolio crashes, does one stock carry the loss, or does everything fall a little? This project answers the question on 21 years of US equities and 76 years of the S&P 500, with the probability of sums of random variables conditioned on their total. The same mechanism governs the maximum degree of random triangulations, studied in the companion project [`randtri`](https://github.com/loulounassih-prog/randtri).
 
 It is an empirical research project, not a trading strategy: it states hypotheses, tests them against benchmarks and null models, and reports what holds and what does not. A last study checks out of sample whether the findings give better risk forecasts: value at risk and expected shortfall of the index, the worst day of the coming year, and a risk overlay for market-neutral portfolios.
